@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-200814-64F8-LeastTotientPreimageRatiosAreUnbounded",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0c04980aab90f537a9c06b034aee7e7df7fec28fe3ce4b5534577d085903ab9d",
+      "source": {
+        "revision": "57ec5f2417adfac7401939b346f5b94a95fa866b",
+        "path": "README.md",
+        "sha256": "027ea6257fb2c6b55a58c9ccf89e5bdff17f8a5a17d98adb57355d097d24afd7",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 9, printed page 171 (PDF page 7), question on the least preimages of an increasing sequence of totient values.",
+        "prior_credit": "Paul Erdős posed the increasing-sequence question in 1995. OpenAI restated it as unboundedness in 2026. Its Theorem 2.2 establishes the first alternative for the thresholds one and two and leaves unboundedness open."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\varphi$ be Euler’s totient function. For each positive value $d$ attained by $\\varphi$, let $\\ell(d)$ be its least positive preimage. Is $\\ell(d)/d$ unbounded over these values? That is, for every real $B$, can one find a positive totient value $d$ satisfying the following inequality?\n$$\\frac{\\ell(d)}{d}>B$$\nEquivalently, can one choose a strictly increasing sequence of totient values $d_i$ such that $\\ell(d_i)/d_i\\to+\\infty$?",
+          "title": "Erdős Problem 51 on unbounded ratios of least totient preimages to their values",
+          "value": "The formal statement fixes the domain of positive totient values and the meaning of a least positive preimage. Its real-bound formulation captures the same growth question as Erdős’s increasing sequence."
+        },
+        "zh": {
+          "statement": "设 $\\varphi$ 为欧拉函数。对 $\\varphi$ 取到的每个正整数值 $d$，以 $\\ell(d)$ 表示其最小正原像。比值 $\\ell(d)/d$ 在这些函数值上是否无界？也就是说，对每个实数 $B$，是否都存在一个正的欧拉函数值 $d$ 满足下式？\n$$\\frac{\\ell(d)}{d}>B$$\n等价地，能否选出一列严格递增的欧拉函数值 $d_i$，使 $\\ell(d_i)/d_i\\to+\\infty$？",
+          "title": "埃尔德什第 51 题：欧拉函数最小原像与函数值之比的无界性",
+          "value": "形式化明确了正欧拉函数值的范围和最小正原像的含义。用任意实数界表述，可以检验与原文严格递增序列等价的增长问题。"
+        }
+      }
+    }
+  }
 }
